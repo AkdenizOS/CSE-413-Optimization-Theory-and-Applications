@@ -150,3 +150,10 @@ Grading in Fall 2026-2027: Midterm 30% · Project 30% · Final 40%
 
 Nothing is filed by term yet; this course has no archived material from previous
 cohorts.
+
+
+## CSE 413 research project — Yahya Efe Kuruçay
+
+The ongoing **Budgeted Evidence Selection for Small Local Language Models** research has moved to its [canonical research repository](https://github.com/efekurucay/budgeted-evidence-selection). The repository is currently private; access is required. It contains the manuscript, graphical abstract, experiment records and reproducible code. Tiro is the intended application; this course repository remains the course-material home.
+
+The research originated as an optimization term project. Publication novelty and production answer-quality improvements are not yet established. See [the project pointer](assignments/research-yahya-efe-kurucay.md) for scope.
