@@ -20,6 +20,7 @@
 - [Boyd & Vandenberghe — Ch. 1 (introduction)](../resources/books/boyd-vandenberghe-convex-optimization.pdf#page=15)
 - Boyd slides — Section 1 "Introduction" (`resources/slides/bv_cvxslides.pdf`)
 - [Winston — Ch. 1 (an introduction to model building)](../resources/books/winston-operations-research.pdf#page=17)
+- [Week 1 slides — Introduction to Optimization & Problem Formulation](../resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_01.pdf) · [Lab 01 notebook](../resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab01.ipynb) (Fall 2026-2027)
 
 ## Implement (Python, from scratch)
 - [ ] Set up the environment (`requirements.txt`), verify `numpy`, `scipy`, `matplotlib`.

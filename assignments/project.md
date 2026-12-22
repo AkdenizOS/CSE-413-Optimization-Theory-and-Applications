@@ -2,6 +2,9 @@
 
 **Proposal due:** TBD · **Report + presentation:** TBD
 
+Fall 2026-2027: the project is 30% of the grade and is presented in week 15
+(15 minutes plus a live demo); AI-tool use has to be declared in the report.
+
 The project is where learning outcome **Ö04** is assessed: design an end-to-end
 optimization solution to a real computer-engineering problem under realistic
 constraints, and communicate it in a written report and an oral presentation.

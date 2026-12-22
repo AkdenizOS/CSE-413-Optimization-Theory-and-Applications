@@ -23,6 +23,7 @@
 - [Winston — Ch. 4 (the simplex algorithm)](../resources/books/winston-operations-research.pdf#page=143)
 - [Nocedal & Wright — Ch. 13 (LP: the simplex method)](../resources/books/nocedal-wright-numerical-optimization.pdf#page=374)
 - Pınar, *Doğrusal Optimizasyondan Çıkış* (TR) — "Çokyüzlüler", "Simpleks Yöntemi"
+- [Week 3 slides — Linear Programming I: Geometry & the Simplex Method](../resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_03.pdf) (Fall 2026-2027)
 
 ## Implement
 - [ ] Tableau simplex (`src/optlib/simplex.py`): pivoting, ratio test, Bland's rule.

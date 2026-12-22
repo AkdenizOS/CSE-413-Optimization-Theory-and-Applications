@@ -26,6 +26,7 @@
 - [Boyd — Ch. 2.1 (affine and convex sets)](../resources/books/boyd-vandenberghe-convex-optimization.pdf#page=35) · [Ch. 3.1 (basic properties)](../resources/books/boyd-vandenberghe-convex-optimization.pdf#page=81)
 - [Winston — Ch. 2 (basic linear algebra)](../resources/books/winston-operations-research.pdf#page=27)
 - Pınar, *Dışbükeylik ve Optimizasyon* (TR) — "Dışbükey Kümeler", "Dışbükey Fonksiyonlar"
+- [Lab 02 notebook](../resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab02.ipynb) (Fall 2026-2027: norms and mean vs median, classifying stationary points, Hilbert-matrix conditioning, complex-step derivatives)
 
 ## Implement
 - [ ] Numerical gradient (finite differences) and check it against an analytic gradient.
