@@ -1,0 +1,332 @@
+{
+ "lead": "Modelleme, linear programming, gradient yöntemleri ve KKT: etkileşimli dersler, notlar ve slaytlar.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=midterm-review"
+ },
+ "parts": [
+  {
+   "title": "Vizeye hazırlık",
+   "note": "Temel fikirler ve küçük hesaplar",
+   "items": [
+    {
+     "slug": "midterm-review",
+     "title": "Sıfırdan vizeye: temel fikirler ve küçük hesaplar",
+     "lecture": "W1–W6",
+     "min": 66,
+     "desc": "Ön bilgi gerektirmeyen başlangıç rotası: kavram, çözümlü örnek, kendi hesabın. Modelleme, gradient, simplex, duality, GD ve temel Newton.",
+     "tags": [
+      "Buradan başla",
+      "Sıfırdan öğren"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Temeller",
+   "note": "Modelleme, gradient, Hessian ve convexity",
+   "items": [
+    {
+     "slug": "modeling",
+     "title": "Optimization problem'ini kurmak",
+     "lecture": "W1",
+     "min": 66,
+     "desc": "Decision variable, objective ve constraint, feasible region, local ve global minimum, problem sınıfları ve 6 adımlık modelleme tarifi.",
+     "tags": [
+      "Lab 1"
+     ]
+    },
+    {
+     "slug": "norms-gradients",
+     "title": "Norm'lar, gradient ve gradient checker",
+     "lecture": "W2",
+     "min": 63,
+     "desc": "ℓ1, ℓ2, ℓ∞ ve unit ball'lar, gradient ve directional derivative, least squares, chain rule, finite differences ve gradient checker.",
+     "tags": [
+      "Lab 2"
+     ]
+    },
+    {
+     "slug": "hessian-convexity",
+     "title": "Hessian, Taylor modeli ve convexity",
+     "lecture": "W2",
+     "min": 55,
+     "desc": "Stationary point sınıflandırma, condition number, Taylor modelleri, definiteness testleri, convex set ve convex function, local = global.",
+     "tags": [
+      "Lab 2"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Linear programming",
+   "note": "Simplex, duality ve sensitivity",
+   "items": [
+    {
+     "slug": "lp-geometry",
+     "title": "LP geometrisi: polyhedron, vertex, BFS",
+     "lecture": "W3",
+     "min": 56,
+     "desc": "Job-mix LP, inequality ve standard form, grafik çözüm, basic feasible solution, Fundamental Theorem of LP, bandwidth allocation.",
+     "tags": [
+      "Sınav kalıbı"
+     ]
+    },
+    {
+     "slug": "simplex",
+     "title": "Tableau simplex adım adım",
+     "lecture": "W3",
+     "min": 62,
+     "desc": "cⱼ − zⱼ satırıyla entering variable, ratio test ve pivot, final tableau'yu okumak, z-row convention'ına çeviri, min problem'leri.",
+     "tags": [
+      "HW 2",
+      "Winston §4"
+     ]
+    },
+    {
+     "slug": "simplex-special",
+     "title": "Simplex'in özel durumları",
+     "lecture": "W3–W4",
+     "min": 45,
+     "desc": "Alternative optima, unbounded LP, degeneracy ve Bland's rule, Klee–Minty, artificial variable ile Big-M ve two-phase method.",
+     "tags": [
+      "Winston §4"
+     ]
+    },
+    {
+     "slug": "lp-duality",
+     "title": "LP duality ve complementary slackness",
+     "lecture": "W4",
+     "min": 64,
+     "desc": "Dual'ı kurmak ve işaret tablosu, weak ve strong duality, complementary slackness ile y* bulmak, y*'ı tableau'dan okumak, shadow price.",
+     "tags": [
+      "Winston §6"
+     ]
+    },
+    {
+     "slug": "lp-sensitivity",
+     "title": "Sensitivity analysis: RHS ve objective ranging",
+     "lecture": "W4",
+     "min": 53,
+     "desc": "RHS ranging ve B⁻¹, piecewise linear z*(b), basic ve nonbasic objective coefficient ranging, yeni activity'yi fiyatlamak, solver raporu.",
+     "tags": [
+      "Winston §6"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unconstrained",
+   "note": "Gradient descent, Newton ve BFGS",
+   "items": [
+    {
+     "slug": "gradient-descent",
+     "title": "Gradient descent ve Armijo backtracking",
+     "lecture": "W5",
+     "min": 58,
+     "desc": "Sabit step size, condition number ve zig-zag, exact line search, Armijo ve backtracking trial tablosu, Wolfe koşulları, convergence rate.",
+     "tags": [
+      "Boyd §9"
+     ]
+    },
+    {
+     "slug": "newton-quasi-newton",
+     "title": "Newton, BFGS ve Gauss–Newton",
+     "lecture": "W6",
+     "min": 65,
+     "desc": "Newton step ve decrement, damped Newton, quadratic convergence, affine invariance, secant condition, BFGS, L-BFGS, Gauss–Newton.",
+     "tags": [
+      "Boyd §9"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Constrained",
+   "note": "KKT, water-filling ve barrier method",
+   "items": [
+    {
+     "slug": "lagrange-kkt",
+     "title": "Lagrange multipliers ve KKT",
+     "lecture": "W7",
+     "min": 60,
+     "desc": "W7’nin işlendiği teyit edilmedi; syllabus kapsamında. Multiplier'ın geometrisi, dört KKT koşulu ve case analysis, Slater ve LICQ, dual function ve strong duality, LP duality'nin KKT'si.",
+     "tags": [
+      "Kapsam teyidi",
+      "Boyd §5"
+     ]
+    },
+    {
+     "slug": "water-filling-barrier",
+     "title": "Water-filling ve barrier method",
+     "lecture": "W7",
+     "min": 55,
+     "desc": "W7’nin işlendiği teyit edilmedi; ikinci tur. Water-filling'i KKT ile çözmek ve ν üzerinde bisection, logarithmic barrier, central path ve duality gap m/t, barrier method, Phase I.",
+     "tags": [
+      "Kapsam teyidi",
+      "Boyd §5, §11"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tekrar",
+   "note": "Formül kartı ve karışık tekrar",
+   "items": [
+    {
+     "slug": "formula-sheet",
+     "title": "Formül kartı ve karışık tekrar",
+     "lecture": "W1–W7",
+     "min": 62,
+     "desc": "El yazısı A4 kâğıda haftalara göre ne yazılır: norm ve gradient, tableau kuralları, dual ve sensitivity, line search, Newton, KKT.",
+     "tags": [
+      "Vize öncesi"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finale hazırlık",
+   "note": "Modeli kur, çöz ve gerekçelendir",
+   "items": [
+    {
+     "slug": "final-review",
+     "title": "Finale hazırlık · modeli kur, çöz ve gerekçelendir",
+     "lecture": "W1–W14 · Final",
+     "min": 64,
+     "desc": "KKT ve Adam hesabı yap, dal-sınırla paket seç ve maksimum akışı bir kesitle doğrula."
+    }
+   ]
+  },
+  {
+   "title": "Haftalık notlar",
+   "note": "Her haftanın hedefleri, kavramları ve okuma listesi (İngilizce)",
+   "items": [
+    {
+     "title": "1 · Introduction to Optimization: Modeling",
+     "file": "weeks/01-introduction-and-modeling.md"
+    },
+    {
+     "title": "2 · Mathematical Foundations",
+     "file": "weeks/02-mathematical-foundations.md"
+    },
+    {
+     "title": "3 · Linear Programming I: Geometry and the Simplex Method",
+     "file": "weeks/03-linear-programming-simplex.md"
+    },
+    {
+     "title": "4 · Linear Programming II: Duality and Sensitivity",
+     "file": "weeks/04-lp-duality-and-sensitivity.md"
+    },
+    {
+     "title": "5 · Unconstrained Optimization I: Gradient Descent",
+     "file": "weeks/05-unconstrained-gradient-descent.md"
+    },
+    {
+     "title": "6 · Unconstrained Optimization II: Newton and Quasi-Newton",
+     "file": "weeks/06-unconstrained-newton-quasi-newton.md"
+    },
+    {
+     "title": "7 · Lagrange Multipliers and KKT Conditions",
+     "file": "weeks/07-lagrange-and-kkt.md"
+    },
+    {
+     "title": "8 · Convex Optimization I: Sets, Functions, Problem Hierarchy",
+     "file": "weeks/08-convex-optimization-theory.md"
+    },
+    {
+     "title": "9 · Convex Optimization II: CVXPY and Disciplined Convex Programming",
+     "file": "weeks/09-convex-optimization-cvxpy.md"
+    },
+    {
+     "title": "10 · Stochastic Gradient Methods",
+     "file": "weeks/10-stochastic-gradient-methods.md"
+    },
+    {
+     "title": "11 · Optimization in Machine Learning and Deep Learning",
+     "file": "weeks/11-optimization-in-ml-and-dl.md"
+    },
+    {
+     "title": "12 · Discrete Optimization I: Integer Programming",
+     "file": "weeks/12-integer-programming.md"
+    },
+    {
+     "title": "13 · Discrete Optimization II: Dynamic Programming and Network Optimization",
+     "file": "weeks/13-dynamic-programming-and-networks.md"
+    },
+    {
+     "title": "14 · Metaheuristics and VLSI Applications",
+     "file": "weeks/14-metaheuristics-and-vlsi.md"
+    }
+   ]
+  },
+  {
+   "title": "Slaytlar ve lab notebook'ları",
+   "note": "2026–2027 güz slaytları ve iki lab",
+   "items": [
+    {
+     "title": "W1 · Slaytlar",
+     "file": "resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_01.pdf"
+    },
+    {
+     "title": "W2 · Slaytlar",
+     "file": "resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_02.pdf"
+    },
+    {
+     "title": "W3 · Slaytlar",
+     "file": "resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_03.pdf"
+    },
+    {
+     "title": "W4 · Slaytlar",
+     "file": "resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_04.pdf"
+    },
+    {
+     "title": "W5 · Slaytlar",
+     "file": "resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week05.pdf"
+    },
+    {
+     "title": "W6 · Slaytlar",
+     "file": "resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week06.pdf"
+    },
+    {
+     "title": "Lab 1",
+     "file": "resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab01.ipynb"
+    },
+    {
+     "title": "Lab 2",
+     "file": "resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab02.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Sınav hazırlığı",
+   "note": "Vize tekrar listesi, örnek vize ve örnek final",
+   "items": [
+    {
+     "title": "Vize tekrarı",
+     "file": "exams/midterm-review.md"
+    },
+    {
+     "title": "Örnek vize",
+     "file": "exams/EXAMPLE/midterm.pdf"
+    },
+    {
+     "title": "Örnek vize cevapları",
+     "file": "exams/EXAMPLE/midterm-answers.pdf"
+    },
+    {
+     "title": "Örnek final",
+     "file": "exams/EXAMPLE/final.pdf"
+    },
+    {
+     "title": "Örnek final cevapları",
+     "file": "exams/EXAMPLE/final-answers.pdf"
+    },
+    {
+     "title": "Final özet kâğıdı",
+     "file": "exams/EXAMPLE/final-cheat-sheet.pdf"
+    }
+   ]
+  }
+ ]
+}
