@@ -104,6 +104,19 @@ conditions, not actual exam policy; the current syllabus allows the A4 sheet.
 
 **Date:** TBD · **Scope:** TBD (expect comprehensive, weeks 1-14)
 
+### Fall 2026–2027
+
+A student reported that the term project accounted for 30 points on the final.
+The remaining point distribution is unconfirmed.
+
+### Practice materials for weeks 11 and 14
+
+The [practice final](EXAMPLE/final.pdf) has six questions in English.
+Use the [worked answers](EXAMPLE/final-answers.pdf) and
+[one-page review sheet](EXAMPLE/final-cheat-sheet.pdf) in Turkish to check your work.
+This unofficial exercise excludes the project. Its 60-minute duration and
+100-point distribution apply only to the practice paper.
+
 ### Likely scope
 
 Everything from the midterm, plus:
