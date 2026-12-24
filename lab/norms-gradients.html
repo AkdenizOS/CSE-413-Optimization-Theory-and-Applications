@@ -1019,7 +1019,7 @@ const NG = {
       const c = COL[k];
       ctx.beginPath(); ctx.arc(tx(srv[k][0]), ty(srv[k][1]), 11, 0, 2 * Math.PI);
       ctx.fillStyle = `rgb(${c.join(",")})`; ctx.fill(); ctx.strokeStyle = T.ring; ctx.lineWidth = 2; ctx.stroke();
-      ctx.fillStyle = T.label; ctx.font = "bold 12px Inter Tight, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillStyle = T.label; ctx.font = "bold 12px Manrope, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
       ctx.fillText(k, tx(srv[k][0]), ty(srv[k][1]) + 0.5);
     }
     ctx.beginPath(); ctx.arc(tx(client[0]), ty(client[1]), 6, 0, 2 * Math.PI); ctx.fillStyle = T.client; ctx.fill();
