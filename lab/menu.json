@@ -6,25 +6,9 @@
  },
  "parts": [
   {
-   "title": "Vizeye hazırlık",
-   "note": "Temel fikirler ve küçük hesaplar",
-   "items": [
-    {
-     "slug": "midterm-review",
-     "title": "Sıfırdan vizeye: temel fikirler ve küçük hesaplar",
-     "lecture": "W1–W6",
-     "min": 66,
-     "desc": "Ön bilgi gerektirmeyen başlangıç rotası: kavram, çözümlü örnek, kendi hesabın. Modelleme, gradient, simplex, duality, GD ve temel Newton.",
-     "tags": [
-      "Buradan başla",
-      "Sıfırdan öğren"
-     ]
-    }
-   ]
-  },
-  {
    "title": "Temeller",
    "note": "Modelleme, gradient, Hessian ve convexity",
+   "exam": "vize",
    "items": [
     {
      "slug": "modeling",
@@ -61,6 +45,7 @@
   {
    "title": "Linear programming",
    "note": "Simplex, duality ve sensitivity",
+   "exam": "vize",
    "items": [
     {
      "slug": "lp-geometry",
@@ -118,6 +103,7 @@
   {
    "title": "Unconstrained",
    "note": "Gradient descent, Newton ve BFGS",
+   "exam": "vize",
    "items": [
     {
      "slug": "gradient-descent",
@@ -144,6 +130,7 @@
   {
    "title": "Constrained",
    "note": "KKT, water-filling ve barrier method",
+   "exam": "vize",
    "items": [
     {
      "slug": "lagrange-kkt",
@@ -170,9 +157,21 @@
    ]
   },
   {
-   "title": "Tekrar",
-   "note": "Formül kartı ve karışık tekrar",
+   "title": "Vize sınavı",
+   "note": "Sıfırdan tekrar, formül kartı ve örnek vize",
+   "exam": "vize",
    "items": [
+    {
+     "slug": "midterm-review",
+     "title": "Sıfırdan vizeye: temel fikirler ve küçük hesaplar",
+     "lecture": "W1–W6",
+     "min": 66,
+     "desc": "Ön bilgi gerektirmeyen başlangıç rotası: kavram, çözümlü örnek, kendi hesabın. Modelleme, gradient, simplex, duality, GD ve temel Newton.",
+     "tags": [
+      "Buradan başla",
+      "Sıfırdan öğren"
+     ]
+    },
     {
      "slug": "formula-sheet",
      "title": "Formül kartı ve karışık tekrar",
@@ -182,12 +181,25 @@
      "tags": [
       "Vize öncesi"
      ]
+    },
+    {
+     "title": "Vize tekrarı",
+     "file": "exams/midterm-review.md"
+    },
+    {
+     "title": "Örnek vize",
+     "file": "exams/EXAMPLE/midterm.pdf"
+    },
+    {
+     "title": "Örnek vize cevapları",
+     "file": "exams/EXAMPLE/midterm-answers.pdf"
     }
    ]
   },
   {
-   "title": "Finale hazırlık",
-   "note": "Modeli kur, çöz ve gerekçelendir",
+   "title": "Final sınavı",
+   "note": "Tekrar dersi, örnek final ve özet kâğıdı",
+   "exam": "final",
    "items": [
     {
      "slug": "final-review",
@@ -195,6 +207,18 @@
      "lecture": "W1–W14 · Final",
      "min": 64,
      "desc": "KKT ve Adam hesabı yap, dal-sınırla paket seç ve maksimum akışı bir kesitle doğrula."
+    },
+    {
+     "title": "Örnek final",
+     "file": "exams/EXAMPLE/final.pdf"
+    },
+    {
+     "title": "Örnek final cevapları",
+     "file": "exams/EXAMPLE/final-answers.pdf"
+    },
+    {
+     "title": "Final özet kâğıdı",
+     "file": "exams/EXAMPLE/final-cheat-sheet.pdf"
     }
    ]
   },
@@ -257,74 +281,6 @@
     {
      "title": "14 · Metaheuristics and VLSI Applications",
      "file": "weeks/14-metaheuristics-and-vlsi.md"
-    }
-   ]
-  },
-  {
-   "title": "Slaytlar ve lab notebook'ları",
-   "note": "2026–2027 güz slaytları ve iki lab",
-   "items": [
-    {
-     "title": "W1 · Slaytlar",
-     "file": "resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_01.pdf"
-    },
-    {
-     "title": "W2 · Slaytlar",
-     "file": "resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_02.pdf"
-    },
-    {
-     "title": "W3 · Slaytlar",
-     "file": "resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_03.pdf"
-    },
-    {
-     "title": "W4 · Slaytlar",
-     "file": "resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_04.pdf"
-    },
-    {
-     "title": "W5 · Slaytlar",
-     "file": "resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week05.pdf"
-    },
-    {
-     "title": "W6 · Slaytlar",
-     "file": "resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week06.pdf"
-    },
-    {
-     "title": "Lab 1",
-     "file": "resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab01.ipynb"
-    },
-    {
-     "title": "Lab 2",
-     "file": "resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab02.ipynb"
-    }
-   ]
-  },
-  {
-   "title": "Sınav hazırlığı",
-   "note": "Vize tekrar listesi, örnek vize ve örnek final",
-   "items": [
-    {
-     "title": "Vize tekrarı",
-     "file": "exams/midterm-review.md"
-    },
-    {
-     "title": "Örnek vize",
-     "file": "exams/EXAMPLE/midterm.pdf"
-    },
-    {
-     "title": "Örnek vize cevapları",
-     "file": "exams/EXAMPLE/midterm-answers.pdf"
-    },
-    {
-     "title": "Örnek final",
-     "file": "exams/EXAMPLE/final.pdf"
-    },
-    {
-     "title": "Örnek final cevapları",
-     "file": "exams/EXAMPLE/final-answers.pdf"
-    },
-    {
-     "title": "Final özet kâğıdı",
-     "file": "exams/EXAMPLE/final-cheat-sheet.pdf"
     }
    ]
   }
