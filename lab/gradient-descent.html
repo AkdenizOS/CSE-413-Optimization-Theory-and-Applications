@@ -32,7 +32,7 @@
           <p class="lead">Türevlenebilir unconstrained bir problemde iç minimumda $\nabla f = 0$ gerekir; her stationary point minimum değildir. Bu denklemi çoğu zaman elle çözemeyiz. Gradient descent bu noktaya adım adım yürür: $x_{k+1} = x_k - \alpha_k \nabla f(x_k)$. Bu derste iki soruya cevap arıyoruz: hangi yöne gideceğiz ve o yönde ne kadar ilerleyeceğiz. Sabit step size'ı, exact line search'ü ve Armijo backtracking'i göreceksin. Condition number'ın hızı nasıl belirlediğini de sayılarla ölçeceksin.</p>
           <p>Hocanın slaytları: <a href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week05.pdf" target="_blank" rel="noopener">W5</a></p>
           <p class="src">Kaynak: Week 5 slaytları; Boyd ve Nocedal. Temel örnekler için <a href="midterm-review.html">sıfırdan vizeye çalışma rotası</a>. Bu derste slayt kapsamının ötesinde ek açıklamalar da bulunur.</p>
-          <!-- Kaynak: syllabus Week 5 satırı ("Unconstrained optimization I: gradient descent, step-size selection, convergence rates" / lab "Implementing GD, Armijo/backtracking; sensor-calibration case") · weeks/05-unconstrained-gradient-descent.md · Lab01.ipynb Exercise 2 · Lab02.ipynb Section 4 (Rosenbrock κ ≈ 2508), Section 6 (Q = [[3,1],[1,2]], b = (5,5)), Section 7 (gd()) · Nocedal–Wright §3.1–3.3 ve Ek A.2 · Boyd–Vandenberghe §9.1–9.4 · bv_cvxslides s.287–305 · Winston §11.7 (Example 29, Problems 1–5) · exams/README.md "Write the backtracking line search algorithm". Bütün sayılar python3 ile doğrulandı (/private/tmp/claude-501/lab-cse-413/gd/verify.py, verify2.py, rosen.py). -->
+          <!-- Kaynak: syllabus Week 5 satırı ("Unconstrained optimization I: gradient descent, step-size selection, convergence rates" / lab "Implementing GD, Armijo/backtracking; sensor-calibration case") · 5. hafta planı · Lab01.ipynb Exercise 2 · Lab02.ipynb Section 4 (Rosenbrock κ ≈ 2508), Section 6 (Q = [[3,1],[1,2]], b = (5,5)), Section 7 (gd()) · Nocedal–Wright §3.1–3.3 ve Ek A.2 · Boyd–Vandenberghe §9.1–9.4 · bv_cvxslides s.287–305 · Winston §11.7 (Example 29, Problems 1–5) · exams/README.md "Write the backtracking line search algorithm". Bütün sayılar python3 ile doğrulandı (/private/tmp/claude-501/lab-cse-413/gd/verify.py, verify2.py, rosen.py). -->
           <p class="src">Başlangıç rotası: <a href="midterm-review.html#gd">hocanın slaytlarındaki basit hesaplar ve yöntemlerin amacı</a>. İlk kez çalışıyorsan temel örneklerle başla; daha fazla açıklama ve alıştırma için bu derse devam et.</p>
         </header>
 
@@ -442,7 +442,7 @@ for a in (0.05, 0.3, 0.8):
     <tr><td>Bu ders, Lab 1</td><td>$\alpha$</td><td>$c$</td><td>$\beta$</td><td>$\alpha_0$</td></tr>
     <tr><td>Nocedal–Wright</td><td>$\alpha$</td><td>$c$ (Wolfe'da $c_1$)</td><td>$\rho$</td><td>$\bar\alpha$</td></tr>
     <tr><td>Boyd–Vandenberghe</td><td>$t$</td><td>$\alpha$</td><td>$\beta$</td><td>$t = 1$</td></tr>
-    <tr><td>Repo'daki weeks/05 notu</td><td colspan="4">"parameters $\alpha \in (0, 0.5)$, $\beta \in (0,1)$": Boyd'un yazımı, $\alpha$ burada Armijo sabiti</td></tr>
+    <tr><td>Repo'daki 5. hafta planı notu</td><td colspan="4">"parameters $\alpha \in (0, 0.5)$, $\beta \in (0,1)$": Boyd'un yazımı, $\alpha$ burada Armijo sabiti</td></tr>
   </table></div>
   <div class="box box--rule">
     <span class="box__label">Neden $c &lt; 1/2$?</span>
@@ -450,7 +450,7 @@ for a in (0.05, 0.3, 0.8):
     $$\phi(\alpha^\star) = f - \tfrac12\,\alpha^\star\|g\|^2.$$
     <p>Armijo'nun sağ tarafı $f - c\,\alpha^\star\|g\|^2$. Yani ideal adım <em>ancak</em> $c \le 1/2$ ise kabul edilir. Örnek: Lab 2'nin quadratic'inde $x = 0$, $\alpha^\star = 2/7$: $\phi(2/7) = -50/7$, $c = 1/2$ ile sağ taraf $0 + \tfrac12\cdot\tfrac27\cdot(-50) = -50/7$, tam eşit. Boyd convergence ispatında da $c &lt; 1/2$'yi kullanır.</p>
   </div>
-  <!-- Kaynak: Nocedal–Wright §3.1 (3.4), Şekil 3.2 ve 3.3 · Boyd §9.2 Algorithm 9.2, s.465–466 · bv_cvxslides 9.10 · weeks/05 Key concepts. python: verify.py "exact a=2/7 ... armijo rhs c=.5" eşit. -->
+  <!-- Kaynak: Nocedal–Wright §3.1 (3.4), Şekil 3.2 ve 3.3 · Boyd §9.2 Algorithm 9.2, s.465–466 · bv_cvxslides 9.10 · 5. hafta planı Key concepts. python: verify.py "exact a=2/7 ... armijo rhs c=.5" eşit. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -657,7 +657,7 @@ return α          # sonra x := x + α d</pre>
       <li><strong>L-smooth</strong>: $\|\nabla f(x) - \nabla f(y)\| \le L\|x - y\|$ (iki kez türevlenebilir $f$'te $\nabla^2 f \preceq LI$, yani $L = M$). Sabit $\alpha = 1/L$ her zaman azaltır: $f(x - \tfrac1L\nabla f) \le f(x) - \tfrac{1}{2L}\|\nabla f\|^2$. Quadratic'te $L = \lambda_{\max}$, $m = \lambda_{\min}$.</li>
     </ul>
   </div>
-  <!-- Kaynak: Nocedal–Wright Ek A.2 (A.34 ve sonrası), Exercise 2.13 (1/k sublinear) · Boyd §9.1.2 (9.9), §9.3.1 (9.17)–(9.19), backtracking analizi · Nocedal (3.13) Lipschitz · weeks/05 "L-smoothness and μ-strong convexity". -->
+  <!-- Kaynak: Nocedal–Wright Ek A.2 (A.34 ve sonrası), Exercise 2.13 (1/k sublinear) · Boyd §9.1.2 (9.9), §9.3.1 (9.17)–(9.19), backtracking analizi · Nocedal (3.13) Lipschitz · 5. hafta planı "L-smoothness and μ-strong convexity". -->
   <div class="box box--example">
     <span class="box__label">Örnek · sınır ne kadar kaba?</span>
     <p>Boyd'un $\gamma = 10$ örneğinde exact line search ile gerçek $f$ çarpanı $(9/11)^2 = 0.669$, genel sınır $1 - m/M = 0.9$. $f$ farkını $10^6$ kat küçültmek için gerçekte 35 iteration, sınır 132 diyor. $\kappa = 100$'de 346'ya karşı 1375, $\kappa = 1000$'de 3454'e karşı 13809. Boyd'un dediği gibi sınır yaklaşık 4 kat temkinli, ama $\kappa$'ya bağımlılığı doğru gösteriyor.</p>
@@ -709,7 +709,7 @@ return α          # sonra x := x + α d</pre>
       <li>$P = \mathrm{diag}(2, 8)$: $\Delta x_{\text{sd}} = -P^{-1}g = (-2,\ 1.25)$. $\nabla f^T\Delta x_{\text{sd}} = -(8 + 12.5) = -20.5 = -g^TP^{-1}g$.</li>
     </ul>
   </div>
-  <!-- Kaynak: bv_cvxslides 9.16–9.18 · Boyd §9.4 · weeks/05 "steepest descent in a general norm" · norms-gradients dersindeki directional derivative bölümü. python: verify.py "l1 steepest". -->
+  <!-- Kaynak: bv_cvxslides 9.16–9.18 · Boyd §9.4 · 5. hafta planı "steepest descent in a general norm" · norms-gradients dersindeki directional derivative bölümü. python: verify.py "l1 steepest". -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -753,7 +753,7 @@ return α          # sonra x := x + α d</pre>
       <li>$\log(f(x_k) - p^\star)$'ı $k$'ye karşı çiz; linear convergence düz çizgi verir, eğimi $\kappa$'yı ele verir.</li>
     </ul>
   </div>
-  <!-- Kaynak: Lab02.ipynb hücre 26 (gd(df, x0_, a=0.08, iters=400)), hücre 9–14 (grad_check) · weeks/05 Implement ve Checklist · Boyd §9.3 "stopping criterion ... checked after step 1". -->
+  <!-- Kaynak: Lab02.ipynb hücre 26 (gd(df, x0_, a=0.08, iters=400)), hücre 9–14 (grad_check) · 5. hafta planı Implement ve Checklist · Boyd §9.3 "stopping criterion ... checked after step 1". -->
   <p>Aşağıda üç line search aynı fonksiyonda yarışıyor. Exact line search quadratic'lerde kapalı formdan yapılıyor. Rosenbrock'ta $\phi(\alpha)$ bir quartic, $\phi'(\alpha)$ bir cubic. Bu ışında $\phi$'nin iki local minimum'u olabiliyor, bu yüzden kod cubic'in bütün pozitif köklerini buluyor ve $\phi$'yi en küçük yapanı seçiyor. Backtracking $\alpha_0 = 1$, $\beta = 0.5$, $c = 10^{-4}$ kullanıyor. Durma: quadratic'lerde $\|\nabla f\| \le 10^{-6}$, Rosenbrock'ta $10^{-3}$, en çok 20000 iteration.</p>
   <p class="w-gradient-descent-guess"><b>Önce tahmin et:</b> $\kappa = 50$ olan quadratic'te sabit $\alpha = 1/L$ kaç kat yavaş kalır? Rosenbrock'ta exact line search backtracking'i kaç kat geçer, yoksa geçemez mi?</p>
   <div class="w-gradient-descent-card" id="rc">
@@ -788,7 +788,7 @@ return α          # sonra x := x + α d</pre>
     </ul>
   </div>
   <div class="box box--exam" data-exam="w5-lab5-implement"><span class="box__label">Week 5 · Implement listesi · lab görevi</span>
-    <p>"- [ ] <code>gradient_descent</code> with fixed step, exact line search, and backtracking. - [ ] Rosenbrock and ill-conditioned quadratics as test problems. - [ ] Convergence plot: <code>log(f(x_k) − p*)</code> vs. <code>k</code> for several <code>κ</code>." Checklist: "Observed linear rate matches the theoretical bound", "Backtracking implemented without any library helper". (weeks/05'ten, olduğu gibi)</p>
+    <p>"- [ ] <code>gradient_descent</code> with fixed step, exact line search, and backtracking. - [ ] Rosenbrock and ill-conditioned quadratics as test problems. - [ ] Convergence plot: <code>log(f(x_k) − p*)</code> vs. <code>k</code> for several <code>κ</code>." Checklist: "Observed linear rate matches the theoretical bound", "Backtracking implemented without any library helper". (5. hafta planından, olduğu gibi)</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>Tek bir fonksiyon yaz, line search'ü bir parametreyle seç: <code>"fixed"</code>, <code>"exact"</code>, <code>"backtracking"</code>. Exact sadece quadratic'te kapalı formda: $\alpha = g^Tg/g^TQg$.</p></div></details>
     <details class="hint"><summary>İpucu 2</summary><div><p>"Theoretical bound" ile karşılaştırma için $f = \tfrac12(x_1^2 + \kappa x_2^2)$'yi $(\kappa, 1)$'den başlat: exact line search'te oran tam olarak $((\kappa-1)/(\kappa+1))^2$ çıkmalı (Boyd §9.3.2).</p></div></details>
     <details class="reveal"><summary>Çözümü göster</summary><div>
@@ -832,8 +832,7 @@ for kappa in (2, 10, 50):
     plt.semilogy(h, label=f"kappa={kappa}")</pre>
       <p>Beklenen gözlem: exact line search'te $f$ oranı her adımda tam $((\kappa-1)/(\kappa+1))^2$ ($\kappa = 10$ için 0.6694); semilog çizgiler düz ve eğimleri $\kappa$ büyüdükçe yataylaşıyor. Backtracking'li GD Rosenbrock'ta $(-1.2, 1)$'den $\|\nabla f\| \le 10^{-3}$'e 5231 iteration'da varıyor; ilk adımda 10 kez yarıya iniyor.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/weeks/05-unconstrained-gradient-descent.md" target="_blank" rel="noopener">Orijinal görev listesi (weeks/05)</a></p>
-    <!-- Kaynak: weeks/05-unconstrained-gradient-descent.md "Implement" ve "Checklist" · syllabus Week 5 lab sütunu. python: rosen.py (5231 iteration, ilk adım 10 red), verify.py (gamma=10 oranı 0.669421). Yarış sayıları (Lab 2 q: exact 11 / bt 75; κ=10: exact 83 / bt 65; Rosenbrock: exact 10124 / bt 5231 / sabit 0.001 14789) sayfanın kendi kodu node ile çalıştırılarak alındı; Rosenbrock'un üç sayısı da python ile aynı (exact: numpy.roots ile cubic'in pozitif kökleri, ilk ışında alpha = 0.012249, f = 0.194690; ilk local minimum alpha = 0.000788, f = 4.128097). -->
+    <!-- Kaynak: 5. hafta planı "Implement" ve "Checklist" · syllabus Week 5 lab sütunu. python: rosen.py (5231 iteration, ilk adım 10 red), verify.py (gamma=10 oranı 0.669421). Yarış sayıları (Lab 2 q: exact 11 / bt 75; κ=10: exact 83 / bt 65; Rosenbrock: exact 10124 / bt 5231 / sabit 0.001 14789) sayfanın kendi kodu node ile çalıştırılarak alındı; Rosenbrock'un üç sayısı da python ile aynı (exact: numpy.roots ile cubic'in pozitif kökleri, ilk ışında alpha = 0.012249, f = 0.194690; ilk local minimum alpha = 0.000788, f = 4.128097). -->
   </div>
   <div class="box box--exam" data-exam="winston-11.7-P4"><span class="box__label">Winston §11.7 Problem 4 · kitap alıştırması</span>
     <p>"How would you modify the method of steepest ascent if each variable $x_i$ were constrained to lie in an interval $[a_i, b_i]$?"</p>

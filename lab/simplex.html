@@ -40,7 +40,7 @@
           <h1>Tableau simplex adım adım: price, ratio test, pivot</h1>
           <p class="lead">Bir önceki derste LP'nin optimum'unun bir vertex'te olduğunu gördün. <strong>Simplex method</strong> bu vertex'leri tek tek denemez: bir vertex'ten başlar, daha iyi bir komşuya bir kenar boyunca yürür, daha iyi komşu kalmayınca durur. Bu derste hocanın tableau'sunu (cⱼ satırı, c_B sütunu, zⱼ ve cⱼ − zⱼ) her pivot'uyla elle doldurmayı, final tableau'dan çözümü ve shadow price'ları okumayı, Lab 3'teki z-row convention'ını ve min problem'lerini öğreneceksin.</p>
           <p>Hocanın slaytları: <a href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_03.pdf" target="_blank" rel="noopener">W3</a></p>
-          <!-- Kaynak: Week_03.pdf s.11–20, 24–26 (Part II: The Simplex Method) · Winston, Operations Research §4.2, §4.5, §4.6 (pdf s.146–169) ve problem'leri · Nocedal & Wright Ch.13 (matris formu) · Lab01.ipynb'deki LP · weeks/03-linear-programming-simplex.md. Bütün tableau'lar kesirli aritmetikle python'da yeniden hesaplandı (verify.py, build.py). -->
+          <!-- Kaynak: Week_03.pdf s.11–20, 24–26 (Part II: The Simplex Method) · Winston, Operations Research §4.2, §4.5, §4.6 (pdf s.146–169) ve problem'leri · Nocedal & Wright Ch.13 (matris formu) · Lab01.ipynb'deki LP · 3. hafta planı. Bütün tableau'lar kesirli aritmetikle python'da yeniden hesaplandı (verify.py, build.py). -->
           <p class="src">Başlangıç rotası: <a href="midterm-review.html#simplex">hocanın slaytlarındaki basit hesaplar ve yöntemlerin amacı</a>. İlk kez çalışıyorsan temel örneklerle başla; daha fazla açıklama ve alıştırma için bu derse devam et.</p>
         </header>
 
@@ -453,7 +453,7 @@
     <a class="src" href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/resources/books/winston-operations-research.pdf">Orijinal soru: Winston, pdf s.165</a>
     <!-- Kaynak: Winston pdf s.165 (book p.148) Problem 5. Referans çözüm yok; build.py ile hesaplandı. -->
   </div>
-  <!-- Kaynak: Week_03.pdf s.19 (Reading the final tableau), s.20 (Stopping rule), s.25 (dictionary). Winston §4.5 (12) ve Remarks 1–2. Nocedal & Wright Ch.13 (pdf s.374), weeks/03 "Reduced costs c̄ = c_N − c_Bᵀ B⁻¹ N". -->
+  <!-- Kaynak: Week_03.pdf s.19 (Reading the final tableau), s.20 (Stopping rule), s.25 (dictionary). Winston §4.5 (12) ve Remarks 1–2. Nocedal & Wright Ch.13 (pdf s.374), 3. hafta planı "Reduced costs c̄ = c_N − c_Bᵀ B⁻¹ N". -->
   <div class="quiz" id="q-read">
     <p class="quiz__q">Job-mix final tableau'sunda bir birim daha CPU (18 yerine 19 core) olsaydı $z$ yaklaşık ne kadar artardı?</p>
     <button class="quiz__opt" data-correct>1<span class="why">Doğru. CPU'nun slack'i $s_3$; onun sütunundaki $z_j = 1$, CPU'nun shadow price'ı.</span></button>

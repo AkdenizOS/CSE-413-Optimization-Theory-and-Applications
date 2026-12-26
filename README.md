@@ -17,22 +17,22 @@ quality when a proof is impossible. Every method is implemented from scratch in 
 
 ## Weekly plan
 
-| # | Topic | Note |
-|---|-------|--------|
-| 1 | Introduction to optimization: modeling | [weeks/01](weeks/01-introduction-and-modeling.md) |
-| 2 | Mathematical foundations: norms, gradient, Taylor, convexity | [weeks/02](weeks/02-mathematical-foundations.md) |
-| 3 | Linear programming I: geometry and simplex | [weeks/03](weeks/03-linear-programming-simplex.md) |
-| 4 | Linear programming II: duality and sensitivity | [weeks/04](weeks/04-lp-duality-and-sensitivity.md) |
-| 5 | Unconstrained I: gradient descent, line search | [weeks/05](weeks/05-unconstrained-gradient-descent.md) |
-| 6 | Unconstrained II: Newton, BFGS, L-BFGS, Gauss-Newton | [weeks/06](weeks/06-unconstrained-newton-quasi-newton.md) |
-| 7 | Lagrange multipliers and KKT conditions | [weeks/07](weeks/07-lagrange-and-kkt.md) |
-| 8 | Convex optimization I: sets, functions, hierarchy | [weeks/08](weeks/08-convex-optimization-theory.md) |
-| 9 | Convex optimization II: CVXPY and DCP | [weeks/09](weeks/09-convex-optimization-cvxpy.md) |
-| 10 | Stochastic gradient methods: SGD, momentum, Adam, ISTA | [weeks/10](weeks/10-stochastic-gradient-methods.md) |
-| 11 | Optimization in ML and deep learning | [weeks/11](weeks/11-optimization-in-ml-and-dl.md) |
-| 12 | Discrete I: integer programming, branch and bound | [weeks/12](weeks/12-integer-programming.md) |
-| 13 | Discrete II: dynamic programming and networks | [weeks/13](weeks/13-dynamic-programming-and-networks.md) |
-| 14 | Metaheuristics and VLSI applications | [weeks/14](weeks/14-metaheuristics-and-vlsi.md) |
+| # | Topic |
+|---|-------|
+| 1 | Introduction to optimization: modeling |
+| 2 | Mathematical foundations: norms, gradient, Taylor, convexity |
+| 3 | Linear programming I: geometry and simplex |
+| 4 | Linear programming II: duality and sensitivity |
+| 5 | Unconstrained I: gradient descent, line search |
+| 6 | Unconstrained II: Newton, BFGS, L-BFGS, Gauss-Newton |
+| 7 | Lagrange multipliers and KKT conditions |
+| 8 | Convex optimization I: sets, functions, hierarchy |
+| 9 | Convex optimization II: CVXPY and DCP |
+| 10 | Stochastic gradient methods: SGD, momentum, Adam, ISTA |
+| 11 | Optimization in ML and deep learning |
+| 12 | Discrete I: integer programming, branch and bound |
+| 13 | Discrete II: dynamic programming and networks |
+| 14 | Metaheuristics and VLSI applications |
 
 ## Grading
 
@@ -82,7 +82,6 @@ content was taught. Start midterm review with [exams/midterm-review.md](exams/mi
 ```
 README.md        This page
 course-info.md   Syllabus summary, grading tracker, resource map (page offsets), glossary
-weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
 exams/           Past papers, a practice midterm (EXAMPLE/), midterm and final prep
 assignments/     Assignment and term-project briefs; your own work in <term>-<you>/
 src/optlib/      From-scratch implementations reused across weeks
@@ -92,9 +91,8 @@ resources/       Syllabus PDF, books/, slides/, papers/, 2026-2027-fall/ (instru
 Per-week scratch code goes in `code/week-NN/` and exploratory Jupyter notebooks in
 `notebooks/` — create them when the first file lands.
 
-Each week note links to the weeks it builds on and leads to, so Obsidian's graph
-view shows the actual dependency chain — simplex (week 3) feeding branch-and-bound
-(week 12) and max-flow (week 13), duality (week 4) feeding KKT (week 7), and so on.
+Topics build on each other: simplex (week 3) feeds branch-and-bound (week 12) and
+max-flow (week 13), duality (week 4) feeds KKT (week 7).
 
 ## Setup
 
@@ -113,9 +111,9 @@ pip install -r requirements.txt
 
 ## Taking notes
 
-Open the week, scroll to the bottom, write under your own heading:
+Keep your notes in `assignments/<term>-<you>/`, one file per week, and never edit
+someone else's folder.
 
-```markdown
 ## Notes — <Name> (<term>)
 ### Lecture
 ### Worked out by hand
@@ -130,21 +128,19 @@ different sections merge in git without conflicts.
 
 | What | Who edits it | When |
 |------|-------------|------|
-| Top of `weeks/NN-*.md` (goals, reading, tasks) | **anyone** | Only when the course itself changes — a new topic, a better reading, a correction. Never for personal notes. |
-| `## Notes — <you>` in a week file | **only you** | Every week. This is your notebook. |
 | `course-info.md`, `exams/README.md`, `assignments/README.md`, `assignments/project.md` | **anyone** | When you learn something durable: a new exam pattern, a better source. |
 | `assignments/<term>-<you>/` | **only you** | Your assignments, projects, submissions. |
 | `resources/<term>/` | **anyone in that term** | Slides, syllabus and lab sheets the instructor issued. |
 | `exams/` | **anyone** | When you get hold of a new paper — blank or answered. Put the writer's surname in the filename (`2026-2027-final-answered-altungoz.pdf`). |
 
 Two students in different years never touch the same file except to improve the
-shared plan — which is the point.
+shared pages — which is the point.
 
 ## Terms
 
 | Term | Instructor | Schedule | Midterm | Final | Notes |
 |------|-----------|----------|---------|-------|-------|
-| Fall 2026-2027 | Arş. Gör. Dr. Taha Yiğit Alkan | TBD | Week 8 | TBD | Efe — in every week file; syllabus, slides and lab notebooks in [resources/2026-2027-fall/](resources/2026-2027-fall/) |
+| Fall 2026-2027 | Arş. Gör. Dr. Taha Yiğit Alkan | TBD | Week 8 | TBD | [Lab lessons](https://akdenizos.org/lab/cse-413/); syllabus, slides and lab notebooks in [resources/2026-2027-fall/](resources/2026-2027-fall/) |
 
 Grading in Fall 2026-2027: Midterm 30% · Project 30% · Final 40%
 

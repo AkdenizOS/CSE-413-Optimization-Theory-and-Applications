@@ -56,7 +56,7 @@
           <div class="lesson-head__meta"><span class="chip">L13</span><span class="chip">Week 1–7</span><span class="chip chip--vize">Vize özeti</span><span class="chip">A4 kartı</span><span class="src">~62 dk · 12 bölüm</span></div>
           <h1>Formül kartı ve karışık tekrar</h1>
           <p class="lead">Vizeye elle yazılmış tek bir A4 formül kâğıdı götürebilirsin. Bu sayfa Week 1–7'nin formüllerini haftaya göre tek yerde topluyor. Her bölümde kâğıda geçecek bir kural kutusu, en sık yapılan hatalar, hazırlık listesindeki elle çözme görevlerinden biri ve bir soru var. Sonda konuların karışık geldiği bir tekrar ve kâğıdını kurup yazdırabileceğin bir checklist bulacaksın. Yeni konu anlatılmıyor: bir formülü anlamadıysan bölümdeki bağlantıdan o dersin sayfasına dön.</p>
-          <!-- Kaynak: resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Syllabus.pdf (Assessment: "One handwritten A4 formula sheet is allowed", Weekly Schedule) · Week_01.pdf s.4–19 · Week_03.pdf s.4–26 · Lab01.ipynb · Lab02.ipynb · exams/README.md "Must be able to do by hand" (7 madde) · weeks/01–07 · Winston Ch.3–6 · Boyd Ch.5, 9.2–9.5, 11.3 · Nocedal & Wright Ch.3, 6, 10, 12. Bütün sayılar verify.py ile (kesirli aritmetik) yeniden hesaplandı. Yedek mock (exams/EXAMPLE) açılmadı. -->
+          <!-- Kaynak: resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Syllabus.pdf (Assessment: "One handwritten A4 formula sheet is allowed", Weekly Schedule) · Week_01.pdf s.4–19 · Week_03.pdf s.4–26 · Lab01.ipynb · Lab02.ipynb · exams/README.md "Must be able to do by hand" (7 madde) · 1–07. hafta planları · Winston Ch.3–6 · Boyd Ch.5, 9.2–9.5, 11.3 · Nocedal & Wright Ch.3, 6, 10, 12. Bütün sayılar verify.py ile (kesirli aritmetik) yeniden hesaplandı. Yedek mock (exams/EXAMPLE) açılmadı. -->
           <p class="src">Başlangıç rotası: <a href="midterm-review.html#last-check">hocanın slaytlarındaki basit hesaplar ve yöntemlerin amacı</a>. İlk kez çalışıyorsan temel örneklerle başla; daha fazla açıklama ve alıştırma için bu derse devam et.</p>
         </header>
 
@@ -141,7 +141,7 @@
       <li>Gradient checker: $\dfrac{\|g - \hat g\|}{\|g\| + \|\hat g\|}$. $10^{-6}$'nın altı doğru, $10^{-3}$'ün üstü bug. $\approx 1/3$: bir 2 çarpanı eksik; tam $1.0$: işaret hatası.</li>
     </ul>
   </div>
-  <!-- Kaynak: Lab02.ipynb Section 1 (x·y = 0, 53.13°, v = (3,−4) → 7/5/4, server tablosu, outlier örneği), Section 2 (cookbook: LS gradient (−10,−22), x* = (2/3, 1/2), chain rule (50, 11)), Section 3 (grad_check, 1e-6 / 1e-3, "missing constant factor gives ≈ 1/3; a sign error gives exactly 1.0"), Section 8 (V-curve, √eps, eps^(1/3)), Exercise 1 · weeks/02 Notes — Efe (norm tablosu), Key concepts "dual norms" · Boyd A.1.6 (dual norm) · Lab01.ipynb Section 2 (central differences). Ayrıntı: norms-gradients.html. -->
+  <!-- Kaynak: Lab02.ipynb Section 1 (x·y = 0, 53.13°, v = (3,−4) → 7/5/4, server tablosu, outlier örneği), Section 2 (cookbook: LS gradient (−10,−22), x* = (2/3, 1/2), chain rule (50, 11)), Section 3 (grad_check, 1e-6 / 1e-3, "missing constant factor gives ≈ 1/3; a sign error gives exactly 1.0"), Section 8 (V-curve, √eps, eps^(1/3)), Exercise 1 · 2. hafta planı Notes — Efe (norm tablosu), Key concepts "dual norms" · Boyd A.1.6 (dual norm) · Lab01.ipynb Section 2 (central differences). Ayrıntı: norms-gradients.html. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -308,7 +308,7 @@
       <li><strong>Infeasibility certificate (Farkas lemma), canonical max primal için:</strong> $Ax \le b$, $x \ge 0$ sisteminin çözümü yok ⇔ $y \ge 0$, $A^Ty \ge 0$, $b^Ty &lt; 0$ sağlayan bir $y$ var. Neden: feasible bir $x$ olsaydı $0 \le (A^Ty)^Tx = y^TAx \le y^Tb &lt; 0$ olurdu. Kontrol: $x_1 \le -1$, $x_1 \ge 0$ için $y = 1$: $A^Ty = 1 \ge 0$, $b^Ty = -1 &lt; 0$. ($Ax = b$, $x \ge 0$ biçiminde $y$ işaretsizdir: $A^Ty \ge 0$, $b^Ty &lt; 0$.)</li>
     </ul>
   </div>
-  <!-- Kaynak: Week_03.pdf s.16 ("a shadow price, a week early"), s.19 (zⱼ under the slacks (0, 3/2, 1) "the dual solution. Week 4 explains why"), s.26 · Winston §6.5 "Finding the Dual of a Nonnormal Max/Min Problem" ve Table 14, §6.7 Dual Theorem, §6.10 complementary slackness, §6.1 Summary (row 0'dan dual okuma) · Boyd §5.2 · weeks/04 Key concepts. Ayrıntı: lp-duality.html. -->
+  <!-- Kaynak: Week_03.pdf s.16 ("a shadow price, a week early"), s.19 (zⱼ under the slacks (0, 3/2, 1) "the dual solution. Week 4 explains why"), s.26 · Winston §6.5 "Finding the Dual of a Nonnormal Max/Min Problem" ve Table 14, §6.7 Dual Theorem, §6.10 complementary slackness, §6.1 Summary (row 0'dan dual okuma) · Boyd §5.2 · 4. hafta planı Key concepts. Ayrıntı: lp-duality.html. -->
   <div class="box box--exam" data-exam="exams-readme-mid-1"><span class="box__label">exams/README.md, midterm "Must be able to do by hand" madde 1 · hazırlık listesi</span>
     <p>"Convert any LP to standard form and build its dual." (Madde bir soru değil; aşağıdaki LP yeni sayılarla yazıldı.)</p>
     <p>$\min\ z = 3x_1 + 2x_2$ s.t. (1) $x_1 + x_2 \ge 4$, (2) $x_1 - x_2 \le 2$, $x_1 \ge 0$, $x_2$ urs. (a) Standard form'a çevir. (b) Dual'ı yaz. (c) İkisinin optimal değerinin eşit olduğunu göster.</p>
@@ -400,7 +400,7 @@
     <p>Kontrol: job-mix'te CPU $b_3 = 27$ ⇒ $x_B = (s_1, x_2, x_1) = (-1, 6, 5)$. $s_1$ çıkar; satırında negatif katsayı sadece $s_3$'te ($-1/3$), oran $|-1/(-1/3)| = 3$, $s_3$ girer. Sonuç $x = (4, 6)$, $s_3 = 3$, $z^* = 42$.</p>
     <p class="src">Ayrıntılı dual simplex ve Farkas kanıtları Week 4 slaytlarında yok; ek çalışma. <a href="lp-sensitivity.html#outside">Dual simplex</a> · <a href="lp-duality.html#outcomes">Farkas</a>.</p>
   </div>
-  <!-- Kaynak: Winston §5.1–5.3 (graphical / LINDO), §6.3 (sensitivity analysis: nonbasic, basic, RHS, new activity), §6.4 (100% rule) · Week_03.pdf s.19 · plan kontrol değerleri b2 ∈ [6,18], c1 ∈ [0,7.5] · weeks/04 Key concepts "Dual simplex; farkas lemma / certificates of infeasibility" · Winston §6.11 (dual simplex) · Pınar Ders 5.2 (Farkas). Dual simplex b3 = 27 → 42 verify2.py'de kontrol edildi. Bütün sayılar verify.py'de LP yeniden çözülerek kontrol edildi (b2 = 15 → 40.5, b2+3 & b3+2 → 42.5, yeni ürün → 42). Ayrıntı: lp-sensitivity.html. -->
+  <!-- Kaynak: Winston §5.1–5.3 (graphical / LINDO), §6.3 (sensitivity analysis: nonbasic, basic, RHS, new activity), §6.4 (100% rule) · Week_03.pdf s.19 · plan kontrol değerleri b2 ∈ [6,18], c1 ∈ [0,7.5] · 4. hafta planı Key concepts "Dual simplex; farkas lemma / certificates of infeasibility" · Winston §6.11 (dual simplex) · Pınar Ders 5.2 (Farkas). Dual simplex b3 = 27 → 42 verify2.py'de kontrol edildi. Bütün sayılar verify.py'de LP yeniden çözülerek kontrol edildi (b2 = 15 → 40.5, b2+3 & b3+2 → 42.5, yeni ürün → 42). Ayrıntı: lp-sensitivity.html. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -438,7 +438,7 @@
       <li>Rate: linear $\|e_{k+1}\| \le r\|e_k\|$, $r &lt; 1$; superlinear $\|e_{k+1}\|/\|e_k\| \to 0$; quadratic $\|e_{k+1}\| \le M\|e_k\|^2$.</li>
     </ul>
   </div>
-  <!-- Kaynak: Lab01.ipynb Exercise 2 (bowl, (1.8, 1.6), α = 0.05 / 0.3 / 0.8) · weeks/05 "steepest descent in a general norm" · Boyd §9.4 (normalized steepest descent, dual norm, ℓ1, quadratic norm) · Boyd §9.2 Algorithm 9.2 (backtracking, α ∈ (0, 0.5), β ∈ (0, 1)), §9.3 · Nocedal & Wright §3.1 (Wolfe, 3.6), Theorem 3.3 (3.29), §3.3 rate tanımları · weeks/05 Key concepts. Ayrıntı: gradient-descent.html. -->
+  <!-- Kaynak: Lab01.ipynb Exercise 2 (bowl, (1.8, 1.6), α = 0.05 / 0.3 / 0.8) · 5. hafta planı "steepest descent in a general norm" · Boyd §9.4 (normalized steepest descent, dual norm, ℓ1, quadratic norm) · Boyd §9.2 Algorithm 9.2 (backtracking, α ∈ (0, 0.5), β ∈ (0, 1)), §9.3 · Nocedal & Wright §3.1 (Wolfe, 3.6), Theorem 3.3 (3.29), §3.3 rate tanımları · 5. hafta planı Key concepts. Ayrıntı: gradient-descent.html. -->
   <div class="box box--exam" data-exam="exams-readme-mid-4"><span class="box__label">exams/README.md, midterm "Must be able to do by hand" madde 4 · hazırlık listesi</span>
     <p>"Write the backtracking line search algorithm." (Madde bir soru değil; algoritmayı yazdıktan sonra yeni bir fonksiyonda bir kez çalıştır.)</p>
     <p>(a) Algoritmayı yaz. (b) $f(x) = 3x_1^2 + x_2^2$, $x_0 = (1, 3)$, $d = -\nabla f(x_0)$, $\alpha_0 = 1$, $\beta = 0.5$, $c = 0.3$ ile deneme tablosunu doldur.</p>
@@ -496,7 +496,7 @@ return α          # then x+ := x + α d</code></pre>
       <li>Seçim: Hessian ucuz ve $n$ küçük → Newton; $n$ büyük → L-BFGS; residual yapısı → Gauss–Newton; gradient yok → Nelder–Mead.</li>
     </ul>
   </div>
-  <!-- Kaynak: Boyd §9.5.1 (Newton step, Newton decrement, λ²/2), Algorithm 9.5, §9.5.3 (damped / quadratically convergent phase) · Nocedal & Wright (6.6) secant, (6.7) curvature, (6.17) H-BFGS, (6.19) B-BFGS, §7.2 L-BFGS, (10.23) Gauss–Newton, §10.3 LM · Lab01.ipynb Exercise 4 (Nelder–Mead vs BFGS) · weeks/06 Key concepts. Ayrıntı: newton-quasi-newton.html. -->
+  <!-- Kaynak: Boyd §9.5.1 (Newton step, Newton decrement, λ²/2), Algorithm 9.5, §9.5.3 (damped / quadratically convergent phase) · Nocedal & Wright (6.6) secant, (6.7) curvature, (6.17) H-BFGS, (6.19) B-BFGS, §7.2 L-BFGS, (10.23) Gauss–Newton, §10.3 LM · Lab01.ipynb Exercise 4 (Nelder–Mead vs BFGS) · 6. hafta planı Key concepts. Ayrıntı: newton-quasi-newton.html. -->
   <div class="box box--exam" data-exam="exams-readme-mid-5"><span class="box__label">exams/README.md, midterm "Must be able to do by hand" madde 5 · hazırlık listesi</span>
     <p>"Derive the Newton step and the Newton decrement." (Madde bir soru değil; türetmeden sonra yeni bir fonksiyonda bir adım at.)</p>
     <p>(a) Newton step'i ikinci derece Taylor modelinden türet; decrement'in modelin tahmin ettiği azalışla ilişkisini göster. (b) $f(x, y) = x^2 + 2y^2 - \ln x$ ($x &gt; 0$), $(1, 1)$ noktasında $\Delta x_{nt}$, $\lambda^2$ ve tahmini azalışı hesapla; tam adımdan sonraki gerçek $f$ ile karşılaştır.</p>
@@ -549,7 +549,7 @@ return α          # then x+ := x + α d</code></pre>
       <li>Sadece equality: $\nabla f_0 = -\nu\nabla h$, contour constraint'e teğet.</li>
     </ul>
   </div>
-  <!-- Kaynak: Boyd §5.1 (Lagrangian, dual function concave, lower bound), §5.2.3 (Slater), §5.5.3 KKT (5.49), §5.6.2–5.6.3 (∂p*/∂uᵢ = −λᵢ*) · Nocedal & Wright §12.1–12.3 · Week_01.pdf s.4 (standard form), s.14 (Lagrange multipliers & KKT) · weeks/07 Key concepts. Ayrıntı: lagrange-kkt.html. -->
+  <!-- Kaynak: Boyd §5.1 (Lagrangian, dual function concave, lower bound), §5.2.3 (Slater), §5.5.3 KKT (5.49), §5.6.2–5.6.3 (∂p*/∂uᵢ = −λᵢ*) · Nocedal & Wright §12.1–12.3 · Week_01.pdf s.4 (standard form), s.14 (Lagrange multipliers & KKT) · 7. hafta planı Key concepts. Ayrıntı: lagrange-kkt.html. -->
   <div class="box box--exam" data-exam="exams-readme-mid-6"><span class="box__label">exams/README.md, midterm "Must be able to do by hand" madde 6 · hazırlık listesi</span>
     <p>"Write all four KKT conditions and apply them to a small problem." (Madde bir soru değil; küçük problem yeni yazıldı.)</p>
     <p>$\min\ (x - 3)^2 + (y - 3)^2$ s.t. $x + y \le 3$, $x \le 1$. Dört KKT koşulunu yaz, bütün active-set durumlarını incele, optimumu ve multiplier'ları bul. $x + y \le 3$'ün sağ tarafı biraz artarsa $p^*$ nasıl değişir?</p>
@@ -602,7 +602,7 @@ return α          # then x+ := x + α d</code></pre>
     <p>Sol taraf $1/\nu$'de artan bir fonksiyon: seviyeyi bisection ile bul. Elle: en düşük $k$ kanalı açık say, $L = (1 + \sum_{i \le k}\alpha_i)/k$, $\alpha_k &lt; L \le \alpha_{k+1}$ olunca dur.</p>
     <p><strong>Barrier:</strong> $\phi(x) = -\sum_i \log(-f_i(x))$; centering $\min\ t f_0(x) + \phi(x)$ ⇒ central path $x^*(t)$; duality gap $m/t$. Dış döngü: centering, $m/t &lt; \varepsilon$ ise dur, $t \leftarrow \mu t$.</p>
   </div>
-  <!-- Kaynak: Boyd Example 5.2 (water-filling, x_i* = max{0, 1/ν* − α_i}), §11.2 (log barrier, central path), §11.3.1 (barrier method, m/t) · Syllabus Week 7 lab ("A KKT checker; water-filling; barrier interior-point method") · weeks/07 ("Can derive water-filling on paper without notes") · Week_03.pdf s.22 ("Interior-point methods ARE polynomial"). Ayrıntı: water-filling-barrier.html. -->
+  <!-- Kaynak: Boyd Example 5.2 (water-filling, x_i* = max{0, 1/ν* − α_i}), §11.2 (log barrier, central path), §11.3.1 (barrier method, m/t) · Syllabus Week 7 lab ("A KKT checker; water-filling; barrier interior-point method") · 7. hafta planı ("Can derive water-filling on paper without notes") · Week_03.pdf s.22 ("Interior-point methods ARE polynomial"). Ayrıntı: water-filling-barrier.html. -->
   <div class="box box--exam" data-exam="exams-readme-mid-7"><span class="box__label">exams/README.md, midterm "Must be able to do by hand" madde 7 · hazırlık listesi</span>
     <p>"Derive water-filling." (Madde bir soru değil; türetmeden sonra yeni sayılarla bir kez çöz.)</p>
     <p>(a) KKT ile $x_i^* = \max(0,\ 1/\nu^* - \alpha_i)$'yi türet. (b) $\alpha = (0.2,\ 0.6,\ 1.4)$ için seviyeyi ve $x^*$'ı bul.</p>

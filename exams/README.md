@@ -25,8 +25,8 @@ exams/2026-2027-final.pdf
 Use `2026-2027-final-answered-<surname>.pdf` when it is somebody's graded answers rather
 than a blank paper. Exam papers live here regardless of whose they are — they are
 study material, and this is where anyone preparing for an exam looks. Only work
-you produced yourself goes elsewhere: assignments and the project under
-`assignments/<term>-<you>/`, notes in your own section of each week file.
+you produced yourself (assignments, the project, notes) goes under
+`assignments/<term>-<you>/`.
 
 Once a few years have accumulated, the useful thing is to read them all and write
 down the pattern. See [CSE 435's exam analysis](https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/README.md)
@@ -98,7 +98,7 @@ conditions, not actual exam policy; the current syllabus allows the A4 sheet.
 <!-- What was reviewed and when. -->
 
 ### Practice problems
-<!-- Links to worked exercises in weeks/*/ and the textbooks. -->
+<!-- Links to worked exercises in the lab and the textbooks. -->
 
 ## Final Exam (40%)
 

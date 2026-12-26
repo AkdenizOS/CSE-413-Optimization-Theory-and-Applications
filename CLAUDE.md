@@ -15,10 +15,8 @@ assignments, and a term project — not a production system.
 - **Language:** English for everything committed — READMEs, notes, code, comments.
   Turkish appears only where the source is Turkish (syllabus quotes, glossary,
   Turkish reference books).
-- **Week notes:** one file per week, `weeks/NN-topic-slug.md`, holding goals,
-  reading, tasks, checklist and, below the shared plan, one
-  `## Notes — <Name> (<term>)` section per person. Scratch code for that
-  week goes in `code/week-NN/`.
+- **Notes:** personal notes go in `assignments/<term>-<person>/`, one file per week.
+  Scratch code for a week goes in `code/week-NN/`.
 - **Where other files go:** exam papers flat in `exams/`; someone's own assignments
   and project in `assignments/<term>-<person>/`; slides and handouts the instructor
   issued in a given term in `resources/<term>/`. A folder exists only once it holds

@@ -28,7 +28,7 @@
           <h1>Water-filling ve barrier (interior-point) method</h1>
           <p class="lead">Week 7'nin lab'ı KKT'ye iki uygulama ekliyor. İlki <strong>water-filling</strong>: KKT koşullarının kapalı formda çözüldüğü klasik örnek. Bir bütçeyi channel'lara dağıtırken çözümün bir "su seviyesi" resmine dönüştüğünü göreceksin. İkincisi <strong>barrier method</strong>: inequality constraint'leri objective'e bir log barrier olarak ekleyip Newton ile çözen interior-point yöntemi. Central path'i job-mix LP üzerinde çizecek, duality gap'in neden tam olarak $m/t$ olduğunu göreceksin.</p>
           <p class="src">Not: Week 7 slaytları ve Lab 7 notebook'u repoda yok. Bu ders Boyd–Vandenberghe, Example 5.2 ve Bölüm 11.1–11.4 ile EE364a slaytlarının 11. bölümü (bv_cvxslides) üzerinden anlatıldı. Water-filling syllabus’ta Week 7 lab konusu; eldeki kapsam bilgisi W7’nin işlendiğini doğrulamıyor. Önce vize rotasını tamamla, bu bölümü kapsam teyidiyle ikinci turda çalış. Barrier method ise hocanın syllabus'ında yalnızca Week 7 lab satırında geçiyor; vizede ne kadar derin sorulacağı belli değil.</p>
-          <!-- Kaynak: resources/books/boyd-vandenberghe-convex-optimization.pdf Example 5.2 (kitap s.245–246, pdf s.259–260), §11.1–11.4 (pdf s.575–595), Exercises 11.1–11.2 (pdf s.637) · resources/slides/bv_cvxslides.pdf s.353–377 (11.1–11.25) ve s.8.7 (analytic center) · Syllabus Week 7 satırı (27G_CSE413_5013_Optimization_Theory_Syllabus.pdf) · course-info.md Week 7 tanımı · Week_01.pdf s.14–15 · Week_03.pdf s.22 · weeks/07-lagrange-and-kkt.md (Goals, Implement, Checklist) · weeks/09 (CVXPY ile dual variable) · exams/README.md "Derive water-filling". Bütün sayılar python3 ile doğrulandı. -->
+          <!-- Kaynak: resources/books/boyd-vandenberghe-convex-optimization.pdf Example 5.2 (kitap s.245–246, pdf s.259–260), §11.1–11.4 (pdf s.575–595), Exercises 11.1–11.2 (pdf s.637) · resources/slides/bv_cvxslides.pdf s.353–377 (11.1–11.25) ve s.8.7 (analytic center) · Syllabus Week 7 satırı (27G_CSE413_5013_Optimization_Theory_Syllabus.pdf) · course-info.md Week 7 tanımı · Week_01.pdf s.14–15 · Week_03.pdf s.22 · 7. hafta planı (Goals, Implement, Checklist) · 9. hafta planı (CVXPY ile dual variable) · exams/README.md "Derive water-filling". Bütün sayılar python3 ile doğrulandı. -->
           <p class="src">Syllabus W7’yi vize kapsamına alıyor; paylaşılan mesajlar bu haftanın işlendiğini doğrulamıyor. Önce <a href="midterm-review.html">hocanın W1–W6 örnekleriyle vize rotasını</a> bitir; bu konuyu kapsam teyidiyle ikinci turda çalış.</p>
         </header>
 
@@ -92,7 +92,7 @@
     </table></div>
     <p>Problem convex ve Slater sağlanıyor: $x^\star$'ın optimal olması için bu koşulları sağlayan bir $(\lambda^\star, \nu^\star)$ bulunması gerekli ve yeterli. Genel teori bir önceki derste: <a href="lagrange-kkt.html">Lagrange multipliers ve KKT</a>.</p>
   </div>
-  <!-- Kaynak: Boyd Example 5.2, KKT sistemi (pdf s.259) · weeks/07 Goals ("Write the Lagrangian..."). -->
+  <!-- Kaynak: Boyd Example 5.2, KKT sistemi (pdf s.259) · 7. hafta planı Goals ("Write the Lagrangian..."). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -163,7 +163,7 @@
       <p><strong>Yorum.</strong> $\alpha_i$ patch $i$'deki zemin yüksekliği, bölge $1/\nu^\star$ seviyesine kadar suyla dolduruluyor; toplam su 1. Patch $i$'nin üstündeki suyun derinliği $x_i^\star$.</p>
     </div></details>
     <p><a href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/resources/books/boyd-vandenberghe-convex-optimization.pdf">Orijinal kitap (Boyd–Vandenberghe, kitap s.245–246, pdf s.259–260)</a></p>
-    <!-- Kaynak: Boyd Example 5.2 · exams/README.md "Must be able to do by hand: Derive water-filling." · weeks/07 Checklist "Can derive water-filling on paper without notes". -->
+    <!-- Kaynak: Boyd Example 5.2 · exams/README.md "Must be able to do by hand: Derive water-filling." · 7. hafta planı Checklist "Can derive water-filling on paper without notes". -->
   </div>
   <div class="quiz" id="q-wf-derive">
     <p class="quiz__q">$\nu^\star = 2$ ve $\alpha_i = 0.7$ olan channel'a ne kadar power gider?</p>
@@ -269,7 +269,7 @@ x = [max(0, 1/nu - a) for a in alpha]</code></pre>
     <p>Bütçeyi $P$'den $P + \Delta P$'ye çıkarırsan optimal değer yaklaşık $-\nu^\star \Delta P$ kadar değişir: $\dfrac{d p^\star}{dP} = -\nu^\star$. Yani bir birim daha power toplam rate'i yaklaşık $\nu^\star$ kadar artırır. Week 4'teki shadow price fikrinin aynısı. Örnekte $\nu^\star = 20/17 \approx 1.176$; $P$'yi $10^{-6}$ artırıp yeniden çözünce sayısal türev $-1.17647$ çıkıyor.</p>
     <p>Week 9'da aynı problemi CVXPY ile çözüp "dual variable"ı karşılaştıracaksın: bütçe constraint'inin dual değeri $\nu^\star$'dır (işareti solver'ın konvansiyonuna göre $\pm$ olabilir).</p>
   </div>
-  <!-- Kaynak: weeks/07 Implement ("Water-filling: closed-form bisection on ν vs. CVXPY solution", "KKT residual checker") · weeks/09 Checklist ("Reproduce your Week 7 water-filling solution in CVXPY and match the dual variable") · Boyd §5.6 (sensitivity) ile aynı fikir. Sayısal türev python ile hesaplandı. -->
+  <!-- Kaynak: 7. hafta planı Implement ("Water-filling: closed-form bisection on ν vs. CVXPY solution", "KKT residual checker") · 9. hafta planı Checklist ("Reproduce your Week 7 water-filling solution in CVXPY and match the dual variable") · Boyd §5.6 (sensitivity) ile aynı fikir. Sayısal türev python ile hesaplandı. -->
   <h3>KKT residual checker</h3>
   <p>Kendi çözümünü kontrol et. Yukarıdaki widget'taki $\alpha$ ve $P$ kullanılır. $\lambda$'yı boş bırakırsan stationarity'den hesaplanır: $\lambda_i = \nu - 1/(\alpha_i + x_i)$. O zaman asıl test dual feasibility ve complementary slackness olur.</p>
   <div class="w-water-filling-barrier-ctl">
@@ -282,7 +282,7 @@ x = [max(0, 1/nu - a) for a in alpha]</code></pre>
   <div class="w-water-filling-barrier-out" id="wf-check-out"></div>
   <div class="box box--exam" data-exam="w7-lab-waterfilling">
     <span class="box__label">Week 7 lab · water-filling ve KKT checker · lab görevi</span>
-    <p>Syllabus, Week 7 lab: "A KKT checker; water-filling; barrier interior-point method". Ders planı (weeks/07, Implement): "Water-filling: closed-form bisection on $\nu$ vs. CVXPY solution." ve "KKT residual checker: given $(x,\lambda,\nu)$, report violation of each of the 4 conditions." (Görevin water-filling kısmı.)</p>
+    <p>Syllabus, Week 7 lab: "A KKT checker; water-filling; barrier interior-point method". Ders planı (7. hafta planı, Implement): "Water-filling: closed-form bisection on $\nu$ vs. CVXPY solution." ve "KKT residual checker: given $(x,\lambda,\nu)$, report violation of each of the 4 conditions." (Görevin water-filling kısmı.)</p>
     <p class="src">Not: Lab 7 notebook'u repoda yok. Aşağıdaki somut veri bu ders için seçildi.</p>
     <p>$\alpha = (0.1,\ 0.4,\ 0.6,\ 1.5)$, $P = 1$. (a) $x^\star$, $\nu^\star$, $\lambda^\star$'ı kapalı formda bul. (b) $\nu$ üzerinde bisection'ın ilk dört adımını yaz. (c) Şu üç adayı KKT koşullarıyla kontrol et: $A$: $x = (0.25, 0.25, 0.25, 0.25)$, $\lambda = 0$, $\nu = 1$. $B$: $x = (0.8, 0.5, 0.3, -0.6)$, $\lambda = 0$, $\nu = 10/9$. $C$: (a)'daki cevabın.</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>(a) Önce dört channel'ı da açık say: seviye $(1 + 2.6)/4$. Bu $\alpha_4 = 1.5$'ten büyük mü?</p></div></details>
@@ -308,8 +308,7 @@ x = [max(0, 1/nu - a) for a in alpha]</code></pre>
       </table></div>
       <p>$A$ eşit bölme: feasible ama optimal değil. $B$, $k = 4$ seviyesini channel atmadan kullanmanın sonucu: stationarity tutuyor ama power negatif. Yalnızca $C$ dört koşulu birden sağlıyor; problem convex olduğu için $C$ optimal.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/weeks/07-lagrange-and-kkt.md">Ders planı (weeks/07)</a> · <a href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Syllabus.pdf">Syllabus</a></p>
-    <!-- Kaynak: Syllabus Week 7 lab satırı · weeks/07 Implement. Veri bu ders için seçildi; (a)–(c) python Fraction ve bisection ile doğrulandı. -->
+    <!-- Kaynak: Syllabus Week 7 lab satırı · 7. hafta planı Implement. Veri bu ders için seçildi; (a)–(c) python Fraction ve bisection ile doğrulandı. -->
   </div>
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>

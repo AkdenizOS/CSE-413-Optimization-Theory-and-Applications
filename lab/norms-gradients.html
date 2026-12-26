@@ -31,7 +31,7 @@
           <p class="lead">Optimization'da iki soru sürekli karşına çıkar: "Bu vector ne kadar büyük?" ve "Fonksiyon hangi yöne doğru artıyor?" Birincisinin cevabı bir <em>norm</em>, ikincisinin cevabı <em>gradient</em>. Bu derste üç norm'u, norm seçiminin cevabı nasıl değiştirdiğini, gradient'i elle ve kurallarla almayı, sonra da elle bulduğun gradient'i bilgisayarla kontrol etmeyi (gradient checker) göreceksin.</p>
           <p>Hocanın slaytları: <a href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_02.pdf" target="_blank" rel="noopener">W2</a> · <a href="https://github.com/AkdenizOS/CSE-413-Optimization-Theory-and-Applications/blob/main/resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab02.ipynb" target="_blank" rel="noopener">Lab 2</a></p>
           <p class="src">Kaynak: Week 2 slaytları; Lab02. Temel örnekler için <a href="midterm-review.html">sıfırdan vizeye çalışma rotası</a>. Bu derste slayt kapsamının ötesinde ek açıklamalar da bulunur.</p>
-          <!-- Kaynak: resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab02.ipynb Section 1–3, Section 8 (floating point, cancellation, log-sum-exp, V-curve hücreleri), Exercise 1 ve 4 · Lab01.ipynb Section 2 (numerical_gradient) · Week_01.pdf s.8 (gradient yönünde contour kaydırma) · Week_03.pdf (L1-norm fitting uygulaması) · Boyd App. A.1 (pdf s.647), A.4 (pdf s.654) · Nocedal §8.1 (pdf s.213) · weeks/02-mathematical-foundations.md, "## Notes — Efe" norm tablosu. Lab01/Lab02 origin/main'de yok (untracked), bu yüzden link verilmedi. -->
+          <!-- Kaynak: resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Lab02.ipynb Section 1–3, Section 8 (floating point, cancellation, log-sum-exp, V-curve hücreleri), Exercise 1 ve 4 · Lab01.ipynb Section 2 (numerical_gradient) · Week_01.pdf s.8 (gradient yönünde contour kaydırma) · Week_03.pdf (L1-norm fitting uygulaması) · Boyd App. A.1 (pdf s.647), A.4 (pdf s.654) · Nocedal §8.1 (pdf s.213) · 2. hafta planı, "## Notes — Efe" norm tablosu. Lab01/Lab02 origin/main'de yok (untracked), bu yüzden link verilmedi. -->
         </header>
 
 <article class="lesson">
@@ -82,7 +82,7 @@
     <p><strong>Her zaman:</strong> $$\|x\|_\infty \le \|x\|_2 \le \|x\|_1 \le \sqrt n\,\|x\|_2 \le n\,\|x\|_\infty$$</p>
     <p>Neden: $\|x\|_2^2 = \sum x_i^2 \ge \max_i x_i^2$ (soldaki eşitsizlik). $\|x\|_1^2 = \sum x_i^2 + 2\sum_{i&lt;j}|x_i||x_j| \ge \|x\|_2^2$ (ortadaki). Sağdaki iki eşitsizlik, norm'ların birbirinden en fazla $\sqrt n$ kat uzaklaşabildiğini söyler (Boyd: "equivalence of norms"). Eşitlik: tek bir component sıfırdan farklıysa, örneğin $(0,-5)$ için üçü de 5.</p>
   </div>
-  <!-- Kaynak: Lab02 Section 1 ilk hücre (x, y, z, e1, v ve assert'ler) · Boyd A.1.1–A.1.4 (pdf s.647–650) · weeks/02 "## Notes — Efe" tablosu (7/5/4 ve sıralama notu). -->
+  <!-- Kaynak: Lab02 Section 1 ilk hücre (x, y, z, e1, v ve assert'ler) · Boyd A.1.1–A.1.4 (pdf s.647–650) · 2. hafta planı "## Notes — Efe" tablosu (7/5/4 ve sıralama notu). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -169,7 +169,7 @@
       <li><strong>Dual norm:</strong> $\|z\|_* = \sup\{z^Tx \mid \|x\| \le 1\}$, ve her zaman $z^Tx \le \|x\|\,\|z\|_*$. ℓ∞'un dual'ı ℓ1, ℓ1'in dual'ı ℓ∞, ℓ2 kendisinin dual'ı. Örnek: $z = (2,-1,3)$ için square üzerinde $z^Tx$ en büyük değerini köşede, $x = (1,-1,1)$'de alır: $2 + 1 + 3 = 6 = \|z\|_1$.</li>
     </ul>
   </div>
-  <!-- Kaynak: Boyd A.1.2 (unit ball özellikleri), A.1.3 (ℓp ailesi, quadratic norm), A.1.6 (dual norm) · weeks/02 "Key concepts: dual norms; norm balls" ve "Implement: Norm-ball visualizer for p = 1, 2, ∞". -->
+  <!-- Kaynak: Boyd A.1.2 (unit ball özellikleri), A.1.3 (ℓp ailesi, quadratic norm), A.1.6 (dual norm) · 2. hafta planı "Key concepts: dual norms; norm balls" ve "Implement: Norm-ball visualizer for p = 1, 2, ∞". -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -186,7 +186,7 @@
       <p><strong>(a)</strong> $\|x\|_1 = 6 + 2 + 9 = \mathbf{17}$, $\|x\|_2 = \sqrt{36 + 4 + 81} = \sqrt{121} = \mathbf{11}$, $\|x\|_\infty = \max(6, 2, 9) = \mathbf{9}$. $9 \le 11 \le 17$ ✓. Sağ taraftaki sınırlar da tutuyor: $17 \le \sqrt3 \cdot 11 \approx 19.05$ ve $11 \le \sqrt 3 \cdot 9 \approx 15.59$.</p>
       <p><strong>(b)</strong> Kümede $|x_1| + |x_2| \le 1$. Dört kenar: $x_1 + x_2 = 1$ (birinci bölge), $-x_1 + x_2 = 1$, $-x_1 - x_2 = 1$, $x_1 - x_2 = 1$. Köşeler $(1,0)$, $(0,1)$, $(-1,0)$, $(0,-1)$. Şekil 45° dönmüş bir kare, yani <strong>diamond</strong>. $(0.5, 0.5)$ için $0.5 + 0.5 = 1$: nokta birinci bölgedeki kenarın tam üstünde, yani sınırda.</p>
     </div></details>
-    <!-- Kaynak: Lab02 Section 1 (v = (3, −4) norm hücresi) ve weeks/02 "Norm-ball visualizer for p = 1, 2, ∞" görevinin yeni sayılarla ikizi; Boyd A.1.2 unit ball. Python ile doğrulandı. -->
+    <!-- Kaynak: Lab02 Section 1 (v = (3, −4) norm hücresi) ve 2. hafta planı "Norm-ball visualizer for p = 1, 2, ∞" görevinin yeni sayılarla ikizi; Boyd A.1.2 unit ball. Python ile doğrulandı. -->
   </div>
   <div class="quiz" id="q-ball">
     <p class="quiz__q">$(0.9,\ 0.5)$ noktası hangi unit ball'ların içinde?</p>
@@ -407,7 +407,7 @@
       <li>$\nabla f^Td &lt; 0$ olan her $d$ bir <strong>descent direction</strong>'dır. Gradient descent dersinin başlangıç noktası bu.</li>
     </ul>
   </div>
-  <!-- Kaynak: Lab02 Section 2 (directional derivative tablosu) · Boyd A.4.2 ("f̃(t) = f(x + tv) ... The scalar f̃′(0) is the directional derivative") · weeks/05 "Descent direction; steepest descent in a general norm". -->
+  <!-- Kaynak: Lab02 Section 2 (directional derivative tablosu) · Boyd A.4.2 ("f̃(t) = f(x + tv) ... The scalar f̃′(0) is the directional derivative") · 5. hafta planı "Descent direction; steepest descent in a general norm". -->
   <p>Aşağıda $f = x^2 + xy + 2y^2$'nin contour'ları var. Bir noktaya tıkla: koyu ok $\nabla f$ (kısaltılmış), kesikli çizgi contour tangent'ı. Turuncu ok seçtiğin unit direction $u$; altındaki gösterge $\nabla f^Tu$'yu $-\|\nabla f\|$ ile $+\|\nabla f\|$ arasında gösteriyor.</p>
   <p class="w-norms-gradients-guess"><b>Önce tahmin et:</b> $P = (1,2)$'de $u$'yu bir tur döndürürsen $\nabla f^Tu$'nun en büyük değeri kaç olur? Hangi açıda sıfır olur?</p>
   <div class="w-norms-gradients-card" id="ct">
@@ -646,7 +646,7 @@
     <p><strong>Hatanın büyüklüğü de ipucu</strong> (Lab02 Tip): bir constant factor eksikse ($g = \hat g/2$) sonuç $\frac{1/2}{1/2 + 1} = \mathbf{1/3}$; sign error ($g = -\hat g$) tam $\frac{2}{2} = \mathbf{1.0}$. Genel olarak $g = c\,\hat g$ ($c &gt; 0$) ise $\frac{|c - 1|}{c + 1}$; örneğin $c = 3$ için $0.5$.</p>
     <p>Neden relative: gradient'in büyüklüğü $10^{6}$ ise $10^{-4}$'lük mutlak fark önemsiz, $10^{-6}$ ise çok büyük. Relative error ölçekten bağımsız. Payda $\|g\| + \|\hat g\|$ olduğu için sonuç hep $[0, 1]$ içinde.</p>
   </div>
-  <!-- Kaynak: Lab02 Section 3 (markdown formülü, grad_check(f, grad, x, h=6e-6), random noktalar rng(0), log-sum-exp/softmax, "forgot the factor 2!", Tip: 1/3 ve 1.0) · weeks/02 Checklist "Gradient checker works (relative error < 1e-6)". -->
+  <!-- Kaynak: Lab02 Section 3 (markdown formülü, grad_check(f, grad, x, h=6e-6), random noktalar rng(0), log-sum-exp/softmax, "forgot the factor 2!", Tip: 1/3 ve 1.0) · 2. hafta planı Checklist "Gradient checker works (relative error < 1e-6)". -->
   <p>Bir fonksiyon ve "iddia edilen" gradient seç (bazıları bilerek bozuk). Stepper her coordinate için $f(x \pm he_i)$'yi ve $\hat g_i$'yi gerçekten hesaplıyor, son karede relative error'ı veriyor.</p>
   <p class="w-norms-gradients-guess"><b>Önce tahmin et:</b> "işaret hatası" seçeneği hangi relative error'ı verir? "Component'ler yer değiştirmiş" seçeneği her noktada aynı sayıyı mı verir?</p>
   <div class="w-norms-gradients-card" id="gc">
