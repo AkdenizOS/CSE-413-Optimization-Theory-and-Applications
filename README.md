@@ -61,7 +61,7 @@ Exam preparation: [exams/README.md](exams/README.md).
 
 ## Instructor material — Fall 2026–2027
 
-The instructor decks cover weeks 1–6. Use the syllabus and Lab01/02 alongside
+The instructor decks cover weeks 1–6, 11 and 14. Use the syllabus and Lab01/02 alongside
 them; the study guide starts from the basic concepts.
 
 | Week | Instructor deck | Main preparation target |
@@ -72,8 +72,10 @@ them; the study guide starts from the basic concepts.
 | 4 | [Duality and sensitivity](resources/2026-2027-fall/27G_CSE413_5013_Optimization_Theory_Week_04.pdf#page=3) | Prices, dual, ranges, data-center case |
 | 5 | [Gradient descent](resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week05.pdf#page=4) | Simple updates, backtracking, rescaling, stopping |
 | 6 | [Newton](resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week06.pdf#page=5) | Scalar Newton, square roots, curvature risk, BFGS/L-BFGS idea |
+| 11 | [Optimization in machine learning](resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week_11.pdf#page=3) | Error as the objective, log loss, neural networks, training in practice |
+| 14 | [Metaheuristics and VLSI](resources/2026-2027-fall/27G_CSE413_5013_OptimizationTheory_Week_14.pdf#page=3) | Simulated annealing, genetic algorithms, particle swarms, bee colony, floorplanning, gate sizing |
 
-Lab01 and Lab02 are in the same resource folder. W7 slides and Lab03–06
+Lab01 and Lab02 are in the same resource folder. Slides for weeks 7–10, 12 and 13 and Lab03–06
 notebooks are not available in the resource folder. Availability of a deck does not prove all its
 content was taught. Start midterm review with [exams/midterm-review.md](exams/midterm-review.md).
 
