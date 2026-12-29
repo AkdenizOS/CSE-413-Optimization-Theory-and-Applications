@@ -1,0 +1,33 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/questions.schema.json",
+ "version": 2,
+ "papers": [
+  {
+   "id": "example-final-cheat-sheet",
+   "title": "EXAMPLE · final cheat sheet",
+   "exam": "final",
+   "file": "exams/archive/EXAMPLE/final-cheat-sheet.pdf"
+  },
+  {
+   "id": "example-final",
+   "title": "EXAMPLE · final",
+   "exam": "final",
+   "file": "exams/archive/EXAMPLE/final.pdf",
+   "solutionFile": "exams/archive/EXAMPLE/final-answers.pdf"
+  },
+  {
+   "id": "example-midterm",
+   "title": "EXAMPLE · midterm",
+   "exam": "vize",
+   "file": "exams/archive/EXAMPLE/midterm.pdf",
+   "solutionFile": "exams/archive/EXAMPLE/midterm-answers.pdf"
+  },
+  {
+   "id": "midterm-review",
+   "title": "midterm review",
+   "exam": "vize",
+   "file": "exams/archive/midterm-review.md"
+  }
+ ],
+ "questions": []
+}

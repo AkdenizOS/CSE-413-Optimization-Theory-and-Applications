@@ -142,7 +142,7 @@ shared pages — which is the point.
 
 | Term | Instructor | Schedule | Midterm | Final | Notes |
 |------|-----------|----------|---------|-------|-------|
-| Fall 2026-2027 | Arş. Gör. Dr. Taha Yiğit Alkan | TBD | Week 8 | TBD | [Lab lessons](https://akdenizos.org/lab/cse-413/); syllabus, slides and lab notebooks in [resources/2026-2027-fall/](resources/2026-2027-fall/) |
+| Fall 2026-2027 | Arş. Gör. Dr. Taha Yiğit Alkan | TBD | Week 8 | TBD | [Lab lessons](https://akdenizos.org/lec/cse-413/); syllabus, slides and lab notebooks in [resources/2026-2027-fall/](resources/2026-2027-fall/) |
 
 Grading in Fall 2026-2027: Midterm 30% · Project 30% · Final 40%
 

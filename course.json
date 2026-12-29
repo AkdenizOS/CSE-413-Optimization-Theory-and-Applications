@@ -1,17 +1,21 @@
 {
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/course.schema.json",
+ "version": 2,
+ "code": "CSE 413",
+ "slug": "cse-413",
+ "repo": "CSE-413-Optimization-Theory-and-Applications",
+ "title": "Optimization Theory and Applications",
+ "program": "cse",
+ "year": 4,
  "lead": "Modelleme, linear programming, gradient yöntemleri ve KKT: etkileşimli dersler ve hocanın slaytları.",
- "start": {
-  "title": "İlk dersten başla",
-  "page": "?konu=midterm-review"
- },
  "parts": [
   {
    "title": "Temeller",
-   "note": "Modelleme, gradient, Hessian ve convexity",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "modeling",
+     "file": "lessons/modeling.html",
      "title": "Optimization problem'ini kurmak",
      "lecture": "W1",
      "min": 66,
@@ -21,7 +25,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "norms-gradients",
+     "file": "lessons/norms-gradients.html",
      "title": "Norm'lar, gradient ve gradient checker",
      "lecture": "W2",
      "min": 63,
@@ -31,7 +37,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "hessian-convexity",
+     "file": "lessons/hessian-convexity.html",
      "title": "Hessian, Taylor modeli ve convexity",
      "lecture": "W2",
      "min": 55,
@@ -40,15 +48,17 @@
       "Lab 2"
      ]
     }
-   ]
+   ],
+   "note": "Modelleme, gradient, Hessian ve convexity",
+   "exam": "vize"
   },
   {
    "title": "Linear programming",
-   "note": "Simplex, duality ve sensitivity",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "lp-geometry",
+     "file": "lessons/lp-geometry.html",
      "title": "LP geometrisi: polyhedron, vertex, BFS",
      "lecture": "W3",
      "min": 56,
@@ -58,7 +68,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "simplex",
+     "file": "lessons/simplex.html",
      "title": "Tableau simplex adım adım",
      "lecture": "W3",
      "min": 62,
@@ -69,7 +81,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "simplex-special",
+     "file": "lessons/simplex-special.html",
      "title": "Simplex'in özel durumları",
      "lecture": "W3–W4",
      "min": 45,
@@ -79,7 +93,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "lp-duality",
+     "file": "lessons/lp-duality.html",
      "title": "LP duality ve complementary slackness",
      "lecture": "W4",
      "min": 64,
@@ -89,7 +105,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "lp-sensitivity",
+     "file": "lessons/lp-sensitivity.html",
      "title": "Sensitivity analysis: RHS ve objective ranging",
      "lecture": "W4",
      "min": 53,
@@ -98,15 +116,17 @@
       "Winston §6"
      ]
     }
-   ]
+   ],
+   "note": "Simplex, duality ve sensitivity",
+   "exam": "vize"
   },
   {
    "title": "Unconstrained",
-   "note": "Gradient descent, Newton ve BFGS",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "gradient-descent",
+     "file": "lessons/gradient-descent.html",
      "title": "Gradient descent ve Armijo backtracking",
      "lecture": "W5",
      "min": 58,
@@ -116,7 +136,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "newton-quasi-newton",
+     "file": "lessons/newton-quasi-newton.html",
      "title": "Newton, BFGS ve Gauss–Newton",
      "lecture": "W6",
      "min": 65,
@@ -125,15 +147,17 @@
       "Boyd §9"
      ]
     }
-   ]
+   ],
+   "note": "Gradient descent, Newton ve BFGS",
+   "exam": "vize"
   },
   {
    "title": "Constrained",
-   "note": "KKT, water-filling ve barrier method",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "lagrange-kkt",
+     "file": "lessons/lagrange-kkt.html",
      "title": "Lagrange multipliers ve KKT",
      "lecture": "W7",
      "min": 60,
@@ -144,7 +168,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "water-filling-barrier",
+     "file": "lessons/water-filling-barrier.html",
      "title": "Water-filling ve barrier method",
      "lecture": "W7",
      "min": 55,
@@ -154,15 +180,17 @@
       "Boyd §5, §11"
      ]
     }
-   ]
+   ],
+   "note": "KKT, water-filling ve barrier method",
+   "exam": "vize"
   },
   {
    "title": "Vize sınavı",
-   "note": "Sıfırdan tekrar, formül kartı ve örnek vize",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "midterm-review",
+     "file": "lessons/midterm-review.html",
      "title": "Sıfırdan vizeye: temel fikirler ve küçük hesaplar",
      "lecture": "W1–W6",
      "min": 66,
@@ -173,7 +201,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "formula-sheet",
+     "file": "lessons/formula-sheet.html",
      "title": "Formül kartı ve karışık tekrar",
      "lecture": "W1–W7",
      "min": 62,
@@ -183,44 +213,70 @@
      ]
     },
     {
-     "title": "Vize tekrarı",
-     "file": "exams/midterm-review.md"
+     "kind": "note",
+     "file": "exams/archive/midterm-review.md",
+     "title": "Vize tekrarı"
     },
     {
-     "title": "Örnek vize",
-     "file": "exams/EXAMPLE/midterm.pdf"
+     "kind": "file",
+     "file": "exams/archive/EXAMPLE/midterm.pdf",
+     "title": "Örnek vize"
     },
     {
-     "title": "Örnek vize cevapları",
-     "file": "exams/EXAMPLE/midterm-answers.pdf"
+     "kind": "file",
+     "file": "exams/archive/EXAMPLE/midterm-answers.pdf",
+     "title": "Örnek vize cevapları"
     }
-   ]
+   ],
+   "note": "Sıfırdan tekrar, formül kartı ve örnek vize",
+   "exam": "vize"
   },
   {
    "title": "Final sınavı",
-   "note": "Tekrar dersi, örnek final ve özet kâğıdı",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "final-review",
+     "file": "lessons/final-review.html",
      "title": "Finale hazırlık · modeli kur, çöz ve gerekçelendir",
      "lecture": "W1–W14 · Final",
      "min": 64,
      "desc": "KKT ve Adam hesabı yap, dal-sınırla paket seç ve maksimum akışı bir kesitle doğrula."
     },
     {
-     "title": "Örnek final",
-     "file": "exams/EXAMPLE/final.pdf"
+     "kind": "file",
+     "file": "exams/archive/EXAMPLE/final.pdf",
+     "title": "Örnek final"
     },
     {
-     "title": "Örnek final cevapları",
-     "file": "exams/EXAMPLE/final-answers.pdf"
+     "kind": "file",
+     "file": "exams/archive/EXAMPLE/final-answers.pdf",
+     "title": "Örnek final cevapları"
     },
     {
-     "title": "Final özet kâğıdı",
-     "file": "exams/EXAMPLE/final-cheat-sheet.pdf"
+     "kind": "file",
+     "file": "exams/archive/EXAMPLE/final-cheat-sheet.pdf",
+     "title": "Final özet kâğıdı"
+    }
+   ],
+   "note": "Tekrar dersi, örnek final ve özet kâğıdı",
+   "exam": "final"
+  },
+  {
+   "id": "sinav-arsivi",
+   "title": "Sınav arşivi & çıkmışlar",
+   "note": "Kırpılmış çıkmış sorular ve ham sınav PDF arşivi",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Soru bankası ve sınav arşivi"
     }
    ]
   }
- ]
+ ],
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=midterm-review"
+ },
+ "questions": "exams/questions.json"
 }
